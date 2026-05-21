@@ -9,6 +9,7 @@ langchain-aws
 langgraph>=0.2
 
 pandas
+polars
 
 requests
 beautifulsoup4
